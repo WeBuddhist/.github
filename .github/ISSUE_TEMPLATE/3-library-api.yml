@@ -1,0 +1,42 @@
+name: 📚 Library · API change or fix
+description: A new endpoint, a change to an endpoint, or a fix in the Buddhist library backend.
+title: "<endpoint or area>: <what is needed>"
+type: Task
+projects: ["WeBuddhist/96"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 🔧 Kind
+      options:
+        - New endpoint or feature
+        - Change to an endpoint
+        - Fix (something is broken)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 📚 What is needed
+      description: Which endpoint, and what should it do? For a fix, what goes wrong?
+      placeholder: e.g. PATCH /v2/categories/{id} to add title translations
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 🎯 Why
+      description: Which app or team needs it, and for what?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: 🧾 Example
+      description: A request, a response or an error message, if you have one.
+      render: json
+  - type: input
+    id: done
+    attributes:
+      label: ✅ Done when
+      placeholder: e.g. a category title can be translated into any site language

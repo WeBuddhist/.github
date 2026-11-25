@@ -1,0 +1,53 @@
+name: 📦 Library · Data upload
+description: Texts, translations, commentaries or audio to add to the Buddhist library.
+title: "Upload <what> to the library"
+type: Task
+projects: ["WeBuddhist/96"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 📦 What to upload
+      description: Which texts or recordings, and in which language?
+      placeholder: e.g. the five books of the Suttapiṭaka, in Pali and English
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 🗂️ Type
+      multiple: true
+      options:
+        - Root text
+        - Translation
+        - Commentary
+        - Audio
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 🔗 Source
+      description: Where is the data now? A link to Drive, a repo or a website.
+    validations:
+      required: true
+  - type: dropdown
+    id: permission
+    attributes:
+      label: 📜 Permission to publish
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: ☑️ Steps
+      description: Whoever picks up the card changes these as needed.
+      value: |
+        - [ ] Prepare and check the data
+        - [ ] Upload to the library
+        - [ ] Review in the app or website

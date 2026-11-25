@@ -1,0 +1,47 @@
+name: 💡 App · New idea or feature
+description: A new feature, an improvement or an idea for the WeBuddhist app.
+title: "<what the app should do>"
+type: Feature
+projects: ["WeBuddhist/160"]
+body:
+  - type: markdown
+    attributes:
+      value: Keep it short. The person who picks up this card adds the details.
+  - type: textarea
+    id: what
+    attributes:
+      label: 💡 What
+      description: What should the app do? One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 🎯 Why
+      description: Who is it for, and what problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: 🖼️ Picture
+      description: A sketch, screenshot or link, if you have one. Drag images here.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 🧩 Tasks per team
+      description: Whoever picks up the card fills this in. Delete a team if it has nothing to do.
+      value: |
+        **📱 App**
+        - [ ]
+
+        **🎨 Design**
+        - [ ]
+
+        **⚙️ Backend**
+        - [ ]
+  - type: input
+    id: done
+    attributes:
+      label: ✅ Done when
+      placeholder: e.g. a user can save a practice to My Practice

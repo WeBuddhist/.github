@@ -1,0 +1,52 @@
+name: 🧪 App · Feedback from testing
+description: Something wrong or confusing that you found while testing the weekly release.
+title: "<what is wrong, where>"
+type: Bug
+projects: ["WeBuddhist/160"]
+body:
+  - type: markdown
+    attributes:
+      value: One problem per card. A screenshot says more than words.
+  - type: textarea
+    id: picture
+    attributes:
+      label: 🖼️ Screenshot or video
+      description: Drag images or a screen recording here.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: ❗ Problem
+      description: What did you see, and what did you expect to see?
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 📱 Phone
+      options:
+        - Android
+        - iPhone
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 🏷️ App version
+      description: In the app, Settings → About. Leave empty if you don't know.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 🧩 Tasks per team
+      description: Whoever picks up the card fills this in. Delete a team if it has nothing to do.
+      value: |
+        **📱 App**
+        - [ ]
+
+        **🎨 Design**
+        - [ ]
+
+        **⚙️ Backend**
+        - [ ]
