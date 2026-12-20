@@ -1,3 +1,29 @@
+# Welcome to WeBuddhist
+
+Helping Buddhist communities **practice, learn and connect daily**.
+
+## Start here: The WeBuddhist Method
+
+### We feel. AI builds. Repeat.
+
+This is how we work. Every team member and AI agent should read [The WeBuddhist Method](https://github.com/WeBuddhist/method) before starting work.
+
+**[Read the Method](https://github.com/WeBuddhist/method) · [Latest PDF (v2026.12.2)](https://github.com/WeBuddhist/method/blob/main/The-WeBuddhist-Method-v2026.12.2.pdf) · [All releases](https://github.com/WeBuddhist/method/releases)**
+
+1. **Feel together** — share users’ experiences; feel their urge, pains and joys.
+2. **Document what they feel** — let AI organize what you observe, feel and measure into the User Constitution.
+3. **Build with AI** — guide AI with the User Constitution and analytics.
+4. **Feel again with more users** — use the solution together and measure: easier to get the job done, less pain, more joy.
+
+<p>
+  <a href="https://github.com/WeBuddhist/method/blob/main/method.png"><img src="https://raw.githubusercontent.com/WeBuddhist/method/main/method.png" alt="The WeBuddhist Method: four steps" width="300" /></a>
+  <a href="https://github.com/WeBuddhist/method/blob/main/before-after.png"><img src="https://raw.githubusercontent.com/WeBuddhist/method/main/before-after.png" alt="Before and after: shared experiences and feelings" width="300" /></a>
+</p>
+
+Every product or service needs a **User Constitution** that documents user reality and desired experience. Record proposed solutions and implementation decisions separately in a **Solution Journal**, giving AI the freedom to rethink solutions from first principles.
+
+---
+
 ## 👋 Welcome to the OpenPecha Community
 
 About OpenPecha:
