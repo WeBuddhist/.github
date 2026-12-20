@@ -8,7 +8,7 @@ Helping Buddhist communities **practice, learn and connect daily**.
 
 This is how we work. Every team member and AI agent should read [The WeBuddhist Method](https://github.com/WeBuddhist/method) before starting work.
 
-**[Read the Method](https://github.com/WeBuddhist/method) · [Latest PDF (v2026.12.5)](https://github.com/WeBuddhist/method/blob/main/The-WeBuddhist-Method-v2026.12.5.pdf) · [Latest release](https://github.com/WeBuddhist/method/releases/latest) · [All releases](https://github.com/WeBuddhist/method/releases)**
+**[Read the Method](https://github.com/WeBuddhist/method) · [Latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Latest release](https://github.com/WeBuddhist/method/releases/latest) · [All releases](https://github.com/WeBuddhist/method/releases)**
 
 1. **Feel together** — share users’ experiences; feel their urge, pains and joys.
 2. **Document what they feel** — let AI organize what you observe, feel and measure into the User Constitution.
