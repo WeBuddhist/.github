@@ -22,6 +22,18 @@ This is how we work. Every team member and AI agent should read [The WeBuddhist 
 
 Every product or service needs a **User Constitution** that documents user reality and success measures. Record all requested and proposed solutions, including high-level concepts and implementation decisions, separately in a **Solution Journal**, giving AI the freedom to rethink solutions from first principles.
 
+## Role playbooks
+
+[All role playbooks](https://github.com/WeBuddhist/method/tree/main/playbooks)
+
+| 🤝 Community Partner | 🛠️ Solutions Engineer |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/community-partner.png" width="300" alt="Community Partner shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.png) | [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/solutions-engineer.png" width="300" alt="Solutions Engineer shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.png) |
+| [**Read the Community Partner playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.md) | [**Read the Solutions Engineer playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.md) |
+| Share the community’s real experience and feelings. | Share that experience; guide AI to find, build and measure solutions. |
+
+**One pair, one community, one shared User Constitution.** Feel together → Document what they feel → Build with AI → Feel again with more users. Repeat. Both roles own user outcomes and analytics.
+
 ---
 
 ## 👋 Welcome to the OpenPecha Community
