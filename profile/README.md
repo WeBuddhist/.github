@@ -12,10 +12,12 @@ This is how we work. Every team member and AI agent should read [The WeBuddhist 
 
 **Every change starts with an end user.** Join someone doing a real job. Share the urge that drives them, the pains along the way and the small joys that make it worth doing. Use those three feelings to decide what to change, what to preserve and what to try next.
 
-1. **Feel together.** Join users in a real activity. Understand their urge, pains and joys. Confirm what you heard and save evidence.
-2. **Document what they feel.** Organize the evidence with AI, explore alternatives with users and record what you agree to build.
-3. **Build with AI.** Implement the agreed improvement, test it and put the updated version in users’ hands.
-4. **Feel again with more users.** Try it together. Is the job easier? Is there less pain and more joy? Record the result and meet again.
+1. **Feel together** · 📅 Connect · 🎙️ Brain Dumps (when starting) · 📁 Firsthand Evidence
+2. **Document what they feel** · 👥 User Personas · 🗺️ User Journeys · 📄 User Constitution
+3. **Build with AI** · 📓 Solution Journal · 📋 Product Specifications · 📱 New Build
+4. **Feel again with more users** · 📅 Follow-up Meetings · 📁 Firsthand Evidence · 📊 Measured Outcomes
+
+When joining a community or exploring a new activity, ask what users do daily, weekly, monthly and yearly, and why. Reuse that account on later visits. Test the new build together on the same job. Is it easier to finish, less painful and more enjoyable?
 
 <p>
   <a href="https://github.com/WeBuddhist/method/blob/main/method.png"><img src="https://raw.githubusercontent.com/WeBuddhist/method/main/method.png" alt="The WeBuddhist Method: four steps" width="300" /></a>
