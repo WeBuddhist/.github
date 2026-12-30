@@ -10,17 +10,19 @@ This is how we work. Every team member and AI agent should read [The WeBuddhist 
 
 **[Read the Method](https://github.com/WeBuddhist/method) · [Latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Latest release](https://github.com/WeBuddhist/method/releases/latest) · [All releases](https://github.com/WeBuddhist/method/releases)**
 
-1. **Feel together** — share users’ experiences; feel their urge, pains and joys.
-2. **Document what they feel** — let AI organize what you observe, feel and measure into the User Constitution.
-3. **Build with AI** — guide AI with the User Constitution and analytics.
-4. **Feel again with more users** — use the solution together and measure: easier to get the job done, less pain, more joy.
+1. **Feel together.** Join users in a real activity. Understand their urge, pains and joys. Confirm what you heard and save evidence.
+2. **Document what they feel.** Organize the evidence with AI, explore alternatives with users and record what you agree to build.
+3. **Build with AI.** Implement the agreed improvement, test it and put the updated version in users’ hands.
+4. **Feel again with more users.** Try it together. Is the job easier? Is there less pain and more joy? Record the result and meet again.
 
 <p>
   <a href="https://github.com/WeBuddhist/method/blob/main/method.png"><img src="https://raw.githubusercontent.com/WeBuddhist/method/main/method.png" alt="The WeBuddhist Method: four steps" width="300" /></a>
   <a href="https://github.com/WeBuddhist/method/blob/main/before-after.png"><img src="https://raw.githubusercontent.com/WeBuddhist/method/main/before-after.png" alt="Before and after: shared experiences and feelings" width="300" /></a>
 </p>
 
-Every product or service needs a **User Constitution** that documents user reality and success measures. Record all requested and proposed solutions, including high-level concepts and implementation decisions, separately in a **Solution Journal**, giving AI the freedom to rethink solutions from first principles.
+Use the **User Evidence** folder to update the **User Constitution**. Explore options in the **Solution Journal** folder and record agreed changes in **Product Specifications**. Deliver a tested, versioned build that users can open. Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days.
+
+Keep at least 80% of the experience familiar in each phase. Change at most 20% and verify that users feel comfortable before the next phase.
 
 ## Role playbooks
 
@@ -30,7 +32,7 @@ Every product or service needs a **User Constitution** that documents user reali
 | --- | --- |
 | [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/community-partner.png" width="300" alt="Community Partner shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.png) | [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/solutions-engineer.png" width="300" alt="Solutions Engineer shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.png) |
 | [**Read the Community Partner playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.md) | [**Read the Solutions Engineer playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.md) |
-| Share the community’s real experience and feelings. | Share that experience; guide AI to find, build and measure solutions. |
+| Represents members, brings evidence and resources, and organizes testing. | Owns all four artifacts, builds with AI and gets the tested version to users. |
 
 **One pair, one community, one shared User Constitution.** Feel together → Document what they feel → Build with AI → Feel again with more users. Repeat. Both roles own user outcomes and analytics.
 
