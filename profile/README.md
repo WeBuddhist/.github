@@ -30,13 +30,17 @@ Keep at least 80% of the experience familiar in each phase. Change at most 20% a
 
 ## Role playbooks
 
+Use **Community-Embedded Engineer (CEE)** within WeBuddhist and with partners. Use **Forward Deployed Engineer (FDE)** on CVs and LinkedIn. Both titles describe the same role.
+
 [All role playbooks](https://github.com/WeBuddhist/method/tree/main/playbooks)
 
-| 🤝 Community Partner | 🛠️ Solutions Engineer |
+| 🤝 Community Partner | 🛠️ Community-Embedded Engineer (Forward Deployed Engineer) |
 | --- | --- |
-| [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/community-partner.png" width="300" alt="Community Partner shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.png) | [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/solutions-engineer.png" width="300" alt="Solutions Engineer shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.png) |
-| [**Read the Community Partner playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.md) | [**Read the Solutions Engineer playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.md) |
-| Represents members, brings evidence and resources, and organizes testing. | Owns all four artifacts, builds with AI and gets the tested version to users. |
+| [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/community-partner.png" width="300" alt="Community Partner shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.png) | [<img src="https://raw.githubusercontent.com/WeBuddhist/method/main/playbooks/solutions-engineer.png" width="300" alt="Community-Embedded Engineer shareable">](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.png) |
+| [**Read the Community Partner playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/community-partner.md) | [**Read the Community-Embedded Engineer playbook**](https://github.com/WeBuddhist/method/blob/main/playbooks/solutions-engineer.md) |
+| Represents members, brings evidence and resources, and organizes testing. | Owns all four artifacts, guides AI and gets the tested version to users. |
+
+AI writes all the code. The engineer decides what to build with users, verifies the result and helps people adopt it.
 
 **One pair, one community, one shared User Constitution.** Feel together → Document what they feel → Build with AI → Feel again with more users. Repeat. Both roles own user outcomes and analytics.
 
